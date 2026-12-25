@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.4.7",
-  "apkUrl": "https://github.com/garat2003-art/alhasir-tv-updates/releases/download/v0.4.7/Alhasir_TV.apk",
-  "sha256": "6ce25fc7a035e591b362846fd650040f8c8bb441ad9b667be39cb17bef4ea823",
-  "notes": "التحديث من داخل التطبيق"
+  "versionCode": 36,
+  "versionName": "0.4.9",
+  "apkUrl": "https://github.com/garat2003-art/alhasir-tv-updates/releases/download/v0.4.9/Alhasir_TV.apk",
+  "sha256": "e772f996174ded7bd4062a245e208638f0753b4a56188c9bffc0600cc9ae2c2e",
+  "notes": "إصلاح الاستئناف وأزرار البث والحلقات واسم القناة"
 }
