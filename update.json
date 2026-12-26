@@ -1,7 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "0.5.2",
-  "apkUrl": "https://github.com/garat2003-art/alhasir-tv-updates/releases/download/v0.5.2/Alhasir_TV.apk",
-  "sizeBytes": 58913045,
-  "notes": "التحديث من الواجهة مع نسبة التحميل، وحذف توقفت عند، ورسالة الاستئناف، وخانة قائمتي في الإعدادات"
+  "versionCode": 40,
+  "versionName": "0.5.3",
+  "apkUrl": "https://github.com/garat2003-art/alhasir-tv-updates/releases/download/v0.5.3/Alhasir_TV.apk",
+  "sizeBytes": 58913051,
+  "sha256": "9d3deae72625c5c092afcd5f5a438775c03fd89a73a55cefc22158e7465f8f87",
+  "notes": "إصلاح تحميل التحديث: استئناف من حيث انقطع ونسبة تحميل وإعادة محاولة"
 }
