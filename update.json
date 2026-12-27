@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "0.5.4",
-  "apkUrl": "https://github.com/garat2003-art/alhasir-tv-updates/releases/download/v0.5.4/Alhasir_TV.apk",
-  "sizeBytes": 58994973,
-  "sha256": "f001af44969ee7f0062a9e6869d74a76fc110bcc270ae561f6d371c967532cb0",
-  "notes": "علامة تمت المشاهدة ومعرفة الحلقة التي توقفت عندها"
+  "versionCode": 42,
+  "versionName": "0.5.5",
+  "apkUrl": "https://github.com/garat2003-art/alhasir-tv-updates/releases/download/v0.5.5/Alhasir_TV.apk",
+  "sizeBytes": 58994961,
+  "sha256": "c9837052c3317b74e941f7e2fac9031efdf47a89bfc6445d2efdca967bda921e",
+  "notes": "بقاء صورة القناة ثابتة عند التبديل وعند التقطيع بدل السواد، وتحسين خانة التحديث عند الفتح"
 }
